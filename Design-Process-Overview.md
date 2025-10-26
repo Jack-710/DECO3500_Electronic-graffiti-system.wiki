@@ -89,18 +89,11 @@
 ## 🧩 5. Final Prototype
 Below are screenshots from our high-fidelity system.
 
-![Interface Overview]
-<img width="425" height="848" alt="Screenshot 2025-10-26 230349" src="https://github.com/user-attachments/assets/a7d53ee1-e0c8-4903-b5ff-723f75c9112c" />  
-  
-![Drawing Tools]
-<img width="420" height="872" alt="Screenshot 2025-10-26 230359" src="https://github.com/user-attachments/assets/2e63b285-b4ce-43bb-93c6-ada679f9c872" />   
-  
-![Collaboration]
-<img width="410" height="857" alt="Screenshot 2025-10-26 230416" src="https://github.com/user-attachments/assets/3a1cfbc1-b96c-404b-949c-d3dbd5114150" />  
-  
-![Gallery]
-<img width="426" height="861" alt="Screenshot 2025-10-26 230437" src="https://github.com/user-attachments/assets/16dad3dc-c811-4a72-821c-70dc077e6fb3" />  
-  
+![Interface Overview](https://github.com/user-attachments/assets/a7d53ee1-e0c8-4903-b5ff-723f75c9112c)
+![Drawing Tools](https://github.com/user-attachments/assets/2e63b285-b4ce-43bb-93c6-ada679f9c872)
+![Collaboration](https://github.com/user-attachments/assets/3a1cfbc1-b96c-404b-949c-d3dbd5114150)
+![Gallery](https://github.com/user-attachments/assets/16dad3dc-c811-4a72-821c-70dc077e6fb3)
+
 ---
 
 ## 👥 6. Team Contributions
