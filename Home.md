@@ -1,7 +1,11 @@
 # TagIt! — Electronic Graffiti System
 
 Welcome to the **DECO3500 Electronic Graffiti System (TagIt!)** project Wiki.  
-This space documents our prototype, design process, ethical considerations, and sprint reflections.
+This wiki documents the full development of TagIt! — an interactive public graffiti system created for the DECO3500 Social and Mobile Computing course at The University of Queensland.
+
+It includes our design process, user research, prototype iterations, and ethical reflections.
+
+The purpose of this wiki is to provide a transparent overview of how our team, Deco May Cry, explored the intersection of social collaboration and digital expression through mobile and location-based technologies
 
 ---
 
