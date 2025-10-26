@@ -14,7 +14,6 @@ This space documents our prototype, design process, ethical considerations, and 
 ### 📚 Documentation Index
 - [Design Process Overview](./Design-Process-Overview)
 - [Ethical Considerations](./Ethical-Considerations)
-- [Stand-ups & Sprints](./Stand-ups-and-Sprints)
 
 ---
 
