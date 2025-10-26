@@ -110,4 +110,12 @@ Below are screenshots from our high-fidelity system.
 ## 💭 7. Reflection
 The biggest challenge was balancing *open expression* with *moderation*.  
 Through iterative testing, we found that visibility and collaboration can foster creativity only when users feel safe and respected.  
-Our next step is to improve **real-time synchronisati**
+Our next step is to improve **real-time synchronisation** and **interaction clarity** for smoother multi-user experience.
+
+---
+
+## 📚 8. References
+- Weiser, M. (1991). *The Computer for the 21st Century.*  
+- Hallnäs, L., & Redström, J. (2001). *Slow Technology: Designing for Reflection.*  
+- Loke, L., & Matthews, B. (2020). *Ethics for Interaction Design.*  
+- Striner, A. et al. (2022). *Co-creation Ethics in Design Research.*  
