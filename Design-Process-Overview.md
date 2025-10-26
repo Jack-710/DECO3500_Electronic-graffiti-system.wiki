@@ -89,12 +89,13 @@
 ## 🧩 5. Final Prototype
 Below are screenshots from our high-fidelity system.
 
-![Interface Overview](https://dummyimage.com/960x540/cccccc/000000&text=Interface+Overview)
-![Drawing Tools](https://dummyimage.com/960x540/cccccc/000000&text=Drawing+Tools)
-![Collaboration](https://dummyimage.com/960x540/cccccc/000000&text=Collaboration+Mode)
-![Public Projection](https://dummyimage.com/960x540/cccccc/000000&text=Projection+Display)
 
-*(You can drag and drop your actual screenshots here later — GitHub will automatically upload and embed them.)*
+![Interface Overview]<img width="425" height="848" alt="Screenshot 2025-10-26 230349" src="https://github.com/user-attachments/assets/a7d53ee1-e0c8-4903-b5ff-723f75c9112c" />
+![Drawing Tools]
+![Collaboration]<img width="410" height="857" alt="Screenshot 2025-10-26 230416" src="https://github.com/user-attachments/assets/3a1cfbc1-b96c-404b-949c-d3dbd5114150" />
+![Gallery]<img width="426" height="861" alt="Screenshot 2025-10-26 230437" src="https://github.com/user-attachments/assets/16dad3dc-c811-4a72-821c-70dc077e6fb3" />
+
+
 
 ---
 
