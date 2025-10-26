@@ -7,7 +7,7 @@
 
 ## 🎯 1. Summary & Links
 - 🎨 **Prototype:** [http://47.121.140.22:3000/](http://47.121.140.22:3000/)  
-- 🖼️ **Poster (A2 PDF):** [Poster.pdf](../blob/main/PROJECT_PLAN/Presentation/poster.pdf)  
+- 🖼️ **Poster:** [Poster.pdf](../blob/main/PROJECT_PLAN/Presentation/poster.pdf)  
 - 📘 **Brochure:** [Brochure.pdf](../blob/main/PROJECT_PLAN/Presentation/Brochure.pdf)  
 - 📄 **README:** [Repository README](../blob/main/README.md)
 
