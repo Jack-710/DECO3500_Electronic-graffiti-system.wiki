@@ -7,9 +7,8 @@ This space documents our prototype, design process, ethical considerations, and 
 
 ### 🔗 Quick Access
 - 🎨 **Prototype Demo:** http://47.121.140.22:3000/
-- 🖼️ **A2 Poster:** main/PROJECT_PLAN/Presentation/poster.pdf
-- 📺 **Brochure:** main/PROJECT_PLAN/Presentation/Brochure.pdf
-
+- 🖼️ **A2 Poster:** [Poster.pdf](../blob/main/PROJECT_PLAN/Presentation/poster.pdf)
+- 📺 **Brochure:** [Brochure.pdf](../blob/main/PROJECT_PLAN/Presentation/Brochure.pdf)
 ---
 
 ### 📚 Documentation Index
